@@ -1,0 +1,6 @@
+services:
+  api-playground:
+    build: .
+    ports:
+      - "4174:4174"
+    restart: unless-stopped

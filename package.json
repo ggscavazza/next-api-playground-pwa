@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "node --test requestBuilder.test.ts"
+    "test": "node --test requestBuilder.test.ts",
+    "start": "node server.ts"
   }
 }
